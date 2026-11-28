@@ -6,7 +6,7 @@ window.KINGDOM = {
 
   /* Put your name here to sign the treasure letter and certificate,
      e.g. senderName: "Sam". Leave it empty to stay mysterious. */
-  senderName: "",
+  senderName: "Ali Abbas",
 
   /* The message inside the treasure chest. Add something only you would
      know (an in-joke, a thing she said) and it will matter even more. */
